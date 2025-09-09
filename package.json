@@ -1,6 +1,6 @@
 {
-  "name": "hbbtv-typings",
-  "version": "1.5.2",
+  "name": "@digital-uk/hbbtv-typings",
+  "version": "3.1.0",
   "description": "Typings for HbbTV 1.5 (TS 102 796 V1.2.1)",
   "keywords": [
     "hbbtv",
@@ -11,16 +11,20 @@
     "declaration"
   ],
   "private": false,
-  "author": "philippsimon",
+  "author": "Digital UK",
+  "contributors": [
+    "philippsimon"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/philippsimon/hbbtv-typings.git"
+    "url": "git+https://github.com/Digital-UK/hbbtv-typings.git"
   },
+  "types": "index.d.ts",
   "bugs": {
-    "url": "https://github.com/philippsimon/hbbtv-typings/issues"
+    "url": "https://github.com/Digital-UK/hbbtv-typings/issues"
   },
-  "homepage": "https://github.com/philippsimon/hbbtv-typings#readme",
+  "homepage": "https://github.com/Digital-UK/hbbtv-typings#readme",
   "scripts": {
     "postversion": "git push && git push --tags",
     "test": "npm run build && npm run tslint",
@@ -28,9 +32,8 @@
     "build": "tsc"
   },
   "devDependencies": {
-    "dtslint": "^0.3.0",
-    "tslint": "^5.10.0",
-    "tslint-microsoft-contrib": "^5.0.3",
-    "typescript": "^2.9.2"
+    "dtslint": "^4.2.1",
+    "tslint": "^6.1.3",
+    "typescript": "^5.8.2"
   }
 }
